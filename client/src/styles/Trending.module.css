@@ -1,0 +1,88 @@
+.container {
+    max-width: 1284px;
+    margin: 0 auto;
+    padding: 24px 16px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid var(--red);
+}
+
+.fireIcon {
+    font-size: 28px;
+}
+
+.title {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.trendingItem {
+    display: grid;
+    grid-template-columns: 48px 240px 1fr;
+    gap: 16px;
+    align-items: center;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px;
+    transition: box-shadow 0.2s;
+}
+
+.trendingItem:hover {
+    box-shadow: var(--card-shadow);
+}
+
+.rank {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--red);
+    text-align: center;
+}
+
+.thumbnail {
+    width: 240px;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    border-radius: 4px;
+    background-color: var(--border);
+}
+
+.info {
+    padding: 8px 0;
+}
+
+.videoTitle {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+}
+
+.meta {
+    font-size: 13px;
+    color: var(--text-secondary);
+    display: flex;
+    gap: 16px;
+}
+
+@media (max-width: 768px) {
+    .trendingItem {
+        grid-template-columns: 32px 1fr;
+    }
+    .thumbnail {
+        display: none;
+    }
+}

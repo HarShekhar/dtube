@@ -1,0 +1,115 @@
+.container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--background);
+    padding: 24px;
+}
+
+.card {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: var(--card-shadow);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--red);
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.title {
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 24px;
+    color: var(--text-primary);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border-color 0.2s;
+}
+
+.input:focus {
+    border-color: var(--red);
+}
+
+.submitBtn {
+    background-color: var(--red);
+    color: var(--white);
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    width: 100%;
+    transition: background-color 0.2s;
+    margin-top: 8px;
+}
+
+.submitBtn:hover {
+    background-color: var(--red-hover);
+}
+
+.error {
+    color: var(--red);
+    font-size: 13px;
+    text-align: center;
+    padding: 8px;
+    background-color: #fff0f0;
+    border-radius: 4px;
+}
+
+.success {
+    color: #2e7d32;
+    font-size: 13px;
+    text-align: center;
+    padding: 8px;
+    background-color: #f0fff0;
+    border-radius: 4px;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.footerLink {
+    color: var(--red);
+    font-weight: 500;
+    margin-left: 4px;
+}
+
+.footerLink:hover {
+    text-decoration: underline;
+}
+
+.forgotLink {
+    text-align: right;
+    font-size: 13px;
+    color: var(--red);
+    cursor: pointer;
+}
+
+.forgotLink:hover {
+    text-decoration: underline;
+}
